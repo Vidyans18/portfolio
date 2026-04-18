@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vidya N S – Information Science Engineering student from Mysuru. Solving real world problems with innovative tech." />
+  <title>Vidya N S | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Vidya<span class="accent">.</span>NS</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="resume.pdf" download class="btn-resume" id="navbar-resume-btn" aria-label="Download Resume">📄 Resume</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">Vidya N S</h1>
+      <div class="hero-role reveal">
+        <span class="role-tag">Student</span>
+        <span class="role-divider">|</span>
+        <span class="role-tag">ISE @ VVCE, Mysuru</span>
+      </div>
+      <p class="hero-tagline reveal">Solving real world problems with <span class="accent-text">innovative tech</span></p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary" id="hero-projects-btn">View Projects</a>
+        <a href="#contact" class="btn btn-outline" id="hero-contact-btn">Contact Me</a>
+        <a href="resume.pdf" download class="btn btn-resume-hero" id="hero-resume-btn">📄 Resume</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://github.com/Vidyans18" target="_blank" rel="noopener" class="social-link" id="hero-github" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vidya-n-s-a646b8398" target="_blank" rel="noopener" class="social-link" id="hero-linkedin" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:vidyans685@gmail.com" class="social-link" id="hero-email" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.908 1.528-1.147C21.69 2.28 24 3.434 24 5.457z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About <span class="accent-text">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <strong>Vidya N S</strong>, a passionate Information Science & Engineering student based in <span class="accent-text">Mysuru, Karnataka</span>. I love building solutions that bridge technology and real-world challenges.</p>
+          <p>Currently in my first year at <strong>Vidyavardhaka College of Engineering</strong>, I'm diving deep into programming, web development, embedded systems, and cloud technologies. I believe in learning by building.</p>
+          <p>My interests span from crafting beautiful web interfaces to programming robotic systems — all driven by a curiosity to understand how technology can solve problems that matter.</p>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card" id="about-degree-card">
+            <div class="info-icon">🎓</div>
+            <div>
+              <p class="info-label">Degree</p>
+              <p class="info-value">B.E. – Information Science & Engineering</p>
+            </div>
+          </div>
+          <div class="info-card" id="about-college-card">
+            <div class="info-icon">🏫</div>
+            <div>
+              <p class="info-label">College</p>
+              <p class="info-value">Vidyavardhaka College of Engineering, Mysuru</p>
+            </div>
+          </div>
+          <div class="info-card" id="about-year-card">
+            <div class="info-icon">📅</div>
+            <div>
+              <p class="info-label">Years</p>
+              <p class="info-value">2024 – 2028</p>
+            </div>
+          </div>
+          <div class="info-card" id="about-gpa-card">
+            <div class="info-icon">⭐</div>
+            <div>
+              <p class="info-label">GPA</p>
+              <p class="info-value">8.95 / 10</p>
+            </div>
+          </div>
+          <div class="info-card" id="about-location-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <p class="info-label">Location</p>
+              <p class="info-value">Mysuru, Karnataka, India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Technical <span class="accent-text">Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal" id="skill-programming">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-web">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🌐</span>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-databases">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🗄️</span>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-tools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools & Cloud</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">AWS</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-iot">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <h3>IoT & Embedded</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Arduino</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">3D Printing</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal" id="skill-soft">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤝</span>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag soft">Communication</span>
+            <span class="skill-tag soft">Teamwork</span>
+            <span class="skill-tag soft">Problem Solving</span>
+            <span class="skill-tag soft">Leadership</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent-text">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" id="project-food-blog">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🍽️</div>
+            <span class="project-status status-completed">Completed</span>
+          </div>
+          <h3 class="project-title">Food Blog</h3>
+          <p class="project-short">A responsive frontend web development project showcasing recipes, reviews, and interactive food content.</p>
+          <div class="project-details" id="food-blog-details">
+            <p>Developed a responsive food blog website using HTML, CSS, and JavaScript with a clean and interactive user interface. The platform showcases recipes, cooking tips, restaurant reviews, and food photography in an organized layout. Focused on responsive design, smooth navigation, and engaging user experience across devices.</p>
+          </div>
+          <div class="project-tags">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="project-actions">
+            <button class="btn-read-more" id="food-blog-toggle" onclick="toggleDetails('food-blog-details', 'food-blog-toggle')">Read More ↓</button>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project-autorobotics">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🦾</div>
+            <span class="project-status status-completed">Completed</span>
+          </div>
+          <h3 class="project-title">AutoRobotics</h3>
+          <p class="project-short">Built a 5 DOF 3D-printed robotic arm capable of precise pick-and-place operations using embedded control systems.</p>
+          <div class="project-details" id="autorobotics-details">
+            <p>Designed and developed a 5 DOF 3D-printed robotic arm for precise pick-and-place operations. Integrated servo motors and embedded control systems to achieve smooth and accurate movement. Demonstrates key concepts of robotics, automation, and mechanical design.</p>
+          </div>
+          <div class="project-tags">
+            <span class="tech-tag">Arduino</span>
+            <span class="tech-tag">C++</span>
+            <span class="tech-tag">3D Printing</span>
+            <span class="tech-tag">Sensors</span>
+          </div>
+          <div class="project-actions">
+            <button class="btn-read-more" id="autorobotics-toggle" onclick="toggleDetails('autorobotics-details', 'autorobotics-toggle')">Read More ↓</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <h2 class="section-title reveal">Achievements &amp; <span class="accent-text">Certifications</span></h2>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal" id="cert-rice">
+          <div class="cert-badge">🏅</div>
+          <div class="cert-info">
+            <h3 class="cert-name">Communication Skills for Engineers</h3>
+            <p class="cert-issuer">Rice University</p>
+            <span class="cert-type">Certification</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" id="cert-coursera">
+          <div class="cert-badge">🔐</div>
+          <div class="cert-info">
+            <h3 class="cert-name">Introduction to Cybersecurity Fundamentals</h3>
+            <p class="cert-issuer">Coursera</p>
+            <span class="cert-type">Certification</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal" id="cert-ibm">
+          <div class="cert-badge">🖥️</div>
+          <div class="cert-info">
+            <h3 class="cert-name">AIX Operating System Fundamentals</h3>
+            <p class="cert-issuer">IBM</p>
+            <span class="cert-type">Certification</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In <span class="accent-text">Touch</span></h2>
+      <p class="section-subtitle reveal">Have a project idea or just want to say hi? My inbox is always open.</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item" id="contact-email-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:vidyans685@gmail.com" class="contact-value">vidyans685@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-linkedin-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/vidya-n-s-a646b8398" target="_blank" rel="noopener" class="contact-value">Vidya N S</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-github-item">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <a href="https://github.com/Vidyans18" target="_blank" rel="noopener" class="contact-value">Vidyans18</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-location-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Mysuru, Karnataka, India</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="form-name">Your Name</label>
+            <input type="text" id="form-name" name="name" placeholder="Enter your name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Your Email</label>
+            <input type="email" id="form-email" name="email" placeholder="Enter your email" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" name="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">Send Message 🚀</button>
+          <p class="form-success" id="form-success-msg">✅ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Designed &amp; Built by <span class="accent-text">Vidya N S</span></p>
+      <p class="footer-sub">© 2024 – 2025 · All rights reserved</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
